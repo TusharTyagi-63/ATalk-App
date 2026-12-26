@@ -1,12 +1,12 @@
 {
-  "versionCode": 84,
-  "versionName": "3.17.2",
-  "tagName": "v3.17.2",
-  "releaseTitle": "ATalk v3.17.2 — Clean Query Alignment & Core Architecture Stability Release",
-  "releaseNotes": "• 01 Clean Query & Database Alignment: Synchronized client message fetch routines and database functions with the clean, hardened security baseline.\n• 02 Core Architecture Stability: Reverted experimental keyboard/map overlays and unified the chat viewport on the proven, stable rendering engine.\n• 03 Full Security Hardening Retained: Maintained PBKDF2 salted PIN hashing with exponential backoff lockout, network security config blocking cleartext traffic, and isolated security credentials table.\n• 04 OTA Update Seamless Compatibility: Built with versionCode 84 to ensure automatic, zero-error in-app updates for all existing installations.",
+  "versionCode": 85,
+  "versionName": "3.18.0",
+  "tagName": "v3.18.0",
+  "releaseTitle": "ATalk v3.18.0 — Backblaze B2 Proxy, RLS Lockdown, 6-Digit OTP & Breach Check",
+  "releaseNotes": "• 01 Backblaze B2 Media Proxy (Supabase Edge Function): Wired chat photo, video, document, and redacted image uploads/downloads through the live authenticated b2-media-proxy Edge Function backed by private Backblaze B2 bucket ATalk-media (us-east-005). All 17 existing files (~8.13 MB) migrated and verified; legacy Supabase bucket set to private.\n• 02 Strict Supabase Auth & RLS Lockdown: Enforced real Supabase GoTrue JWT login on verifyPassword(), removed anonymous auth.uid() IS NULL bypasses inside is_member(), locked down user_sessions, call_signals, typing_indicators, user_statuses, and conversation_members, and dropped anon SECURITY DEFINER warnings from 18 down to 4.\n• 03 6-Digit Email OTP Standard: Updated login, signup, and recovery email OTP prompts, validation limits, and generator from 8 digits to 6 digits to match Supabase Auth configuration.\n• 04 Free Leaked-Password & Strength Protection: Added client-side PasswordSecurityChecker enforcing strong passwords offline plus privacy-preserving HaveIBeenPwned k-Anonymity breach checks (only first 5 SHA-1 characters leave the device).\n• 05 Android Client Security & Realtime Fixes: Restricted audio diagnostic broadcast receiver to DEBUG + RECEIVER_NOT_EXPORTED, fixed global Realtime listener overwrite collision affecting delivery receipts/notifications, enforced fail-closed SHA-256 + packageName OTA update checks, narrowed FileProvider scope, and replaced hardcoded appVer with BuildConfig.VERSION_NAME.\n• 06 Dynamic Production Keystore Support: Added local.properties / environment-variable release signing configuration in Gradle without committing secrets.",
   "apkDownloadUrl": "https://raw.githubusercontent.com/TusharTyagi-63/ATalk-App/main/ATalk-latest.apk",
   "apkFileName": "ATalk-latest.apk",
-  "apkSizeBytes": 37380226,
-  "sha256": "a366a01d03346fc5710bb609d905b9e6d0ae1baa806fe81ed6627bf225fcb1f1",
-  "publishedAt": "2026-11-16T11:36:00Z"
+  "apkSizeBytes": 37383410,
+  "sha256": "0577fa40b2055d0277b83c16a643e96417b38609204c3d655af41626f654ec44",
+  "publishedAt": "2026-12-26T15:00:00Z"
 }

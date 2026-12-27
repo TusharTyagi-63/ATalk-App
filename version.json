@@ -1,12 +1,12 @@
 {
-  "versionCode": 86,
-  "versionName": "3.18.1",
-  "tagName": "v3.18.1",
-  "releaseTitle": "ATalk v3.18.1 — First Production-Signed Release (Private Keystore)",
-  "releaseNotes": "• 01 Production Release Keystore Signing: Signed with the dedicated ATalk production certificate (CN=ATalk, SHA-256: cbd41d49...86592) instead of the Android debug key.\n• 02 One-Time Upgrade Notice: Because earlier versions (v3.18.0 and below) were signed with the debug key, uninstall the previous app once before installing v3.18.1. All future updates will install seamlessly in-place.\n• 03 All v3.18.0 Features & Hardening Included: Backblaze B2 media proxy (b2-media-proxy), live Supabase Phase A RLS lockdown, 6-digit Email OTP, client-side PasswordSecurityChecker (HaveIBeenPwned k-Anonymity), DEBUG-only non-exported audio probe receiver, additive Realtime listener fix, and fail-closed OTA SHA-256 + package verification.",
+  "versionCode": 87,
+  "versionName": "3.18.2",
+  "tagName": "v3.18.2",
+  "releaseTitle": "ATalk v3.18.2 — Security Hardening, Deep UI & Accessibility",
+  "releaseNotes": "• 01 OTA Signer Certificate Pinning: AppUpdateManager now verifies downloaded APK signer SHA-256 matches the installed app certificate before installation.\n• 02 Stronger Vault PIN Hashing: Raised PBKDF2 iterations from 10,000 to 100,000 with automatic seamless upgrade on unlock.\n• 03 FLAG_SECURE on Sensitive Screens: Reference-counted SecureScreenEffect enforces FLAG_SECURE on BiometricUnlockDialog, VaultSetupScreen, AccountSecurityScreen, EncryptedMediaSafeScreen (incl. fullscreen viewer), and DeleteAccountDialog.\n• 04 Deep UI & Accessibility: Added 113 TalkBack contentDescription labels across interactive/stateful/standalone icons, centralized 154 hardcoded Color(0x...) literals into semantic tokens in Color.kt, removed personal handle placeholders, and cleared all AutoMirrored icon & Canvas deprecation warnings.\n• 05 Unit Test Suite: Added JUnit 4 + PasswordSecurityCheckerTest (all unit tests passing).\n• 06 Seamless In-Place Upgrade: Signed with the same ATalk production certificate (CN=ATalk, SHA-256: cbd41d49...86592) as v3.18.1.",
   "apkDownloadUrl": "https://raw.githubusercontent.com/TusharTyagi-63/ATalk-App/main/ATalk-latest.apk",
   "apkFileName": "ATalk-latest.apk",
-  "apkSizeBytes": 37383410,
-  "sha256": "d044b4e4416c2748c322e709c868814d79730b75f96f9d3c545bbba418a58e9c",
-  "publishedAt": "2026-12-27T05:08:00Z"
+  "apkSizeBytes": 37384810,
+  "sha256": "edaf3d72d84db07352ba2e514c5408edb22b7fc3f46469bfe50044d820aef6a6",
+  "publishedAt": "2026-12-27T06:16:20Z"
 }

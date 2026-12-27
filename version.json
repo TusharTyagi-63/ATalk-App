@@ -1,12 +1,12 @@
 {
-  "versionCode": 85,
-  "versionName": "3.18.0",
-  "tagName": "v3.18.0",
-  "releaseTitle": "ATalk v3.18.0 — Backblaze B2 Proxy, RLS Lockdown, 6-Digit OTP & Breach Check",
-  "releaseNotes": "• 01 Backblaze B2 Media Proxy (Supabase Edge Function): Wired chat photo, video, document, and redacted image uploads/downloads through the live authenticated b2-media-proxy Edge Function backed by private Backblaze B2 bucket ATalk-media (us-east-005). All 17 existing files (~8.13 MB) migrated and verified; legacy Supabase bucket set to private.\n• 02 Strict Supabase Auth & RLS Lockdown: Enforced real Supabase GoTrue JWT login on verifyPassword(), removed anonymous auth.uid() IS NULL bypasses inside is_member(), locked down user_sessions, call_signals, typing_indicators, user_statuses, and conversation_members, and dropped anon SECURITY DEFINER warnings from 18 down to 4.\n• 03 6-Digit Email OTP Standard: Updated login, signup, and recovery email OTP prompts, validation limits, and generator from 8 digits to 6 digits to match Supabase Auth configuration.\n• 04 Free Leaked-Password & Strength Protection: Added client-side PasswordSecurityChecker enforcing strong passwords offline plus privacy-preserving HaveIBeenPwned k-Anonymity breach checks (only first 5 SHA-1 characters leave the device).\n• 05 Android Client Security & Realtime Fixes: Restricted audio diagnostic broadcast receiver to DEBUG + RECEIVER_NOT_EXPORTED, fixed global Realtime listener overwrite collision affecting delivery receipts/notifications, enforced fail-closed SHA-256 + packageName OTA update checks, narrowed FileProvider scope, and replaced hardcoded appVer with BuildConfig.VERSION_NAME.\n• 06 Dynamic Production Keystore Support: Added local.properties / environment-variable release signing configuration in Gradle without committing secrets.",
+  "versionCode": 86,
+  "versionName": "3.18.1",
+  "tagName": "v3.18.1",
+  "releaseTitle": "ATalk v3.18.1 — First Production-Signed Release (Private Keystore)",
+  "releaseNotes": "• 01 Production Release Keystore Signing: Signed with the dedicated ATalk production certificate (CN=ATalk, SHA-256: cbd41d49...86592) instead of the Android debug key.\n• 02 One-Time Upgrade Notice: Because earlier versions (v3.18.0 and below) were signed with the debug key, uninstall the previous app once before installing v3.18.1. All future updates will install seamlessly in-place.\n• 03 All v3.18.0 Features & Hardening Included: Backblaze B2 media proxy (b2-media-proxy), live Supabase Phase A RLS lockdown, 6-digit Email OTP, client-side PasswordSecurityChecker (HaveIBeenPwned k-Anonymity), DEBUG-only non-exported audio probe receiver, additive Realtime listener fix, and fail-closed OTA SHA-256 + package verification.",
   "apkDownloadUrl": "https://raw.githubusercontent.com/TusharTyagi-63/ATalk-App/main/ATalk-latest.apk",
   "apkFileName": "ATalk-latest.apk",
   "apkSizeBytes": 37383410,
-  "sha256": "0577fa40b2055d0277b83c16a643e96417b38609204c3d655af41626f654ec44",
-  "publishedAt": "2026-12-26T15:00:00Z"
+  "sha256": "d044b4e4416c2748c322e709c868814d79730b75f96f9d3c545bbba418a58e9c",
+  "publishedAt": "2026-12-27T05:08:00Z"
 }

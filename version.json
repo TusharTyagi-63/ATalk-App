@@ -1,12 +1,12 @@
 {
-  "versionCode": 87,
-  "versionName": "3.18.2",
-  "tagName": "v3.18.2",
-  "releaseTitle": "ATalk v3.18.2 — Security Hardening, Deep UI & Accessibility",
-  "releaseNotes": "• 01 OTA Signer Certificate Pinning: AppUpdateManager now verifies downloaded APK signer SHA-256 matches the installed app certificate before installation.\n• 02 Stronger Vault PIN Hashing: Raised PBKDF2 iterations from 10,000 to 100,000 with automatic seamless upgrade on unlock.\n• 03 FLAG_SECURE on Sensitive Screens: Reference-counted SecureScreenEffect enforces FLAG_SECURE on BiometricUnlockDialog, VaultSetupScreen, AccountSecurityScreen, EncryptedMediaSafeScreen (incl. fullscreen viewer), and DeleteAccountDialog.\n• 04 Deep UI & Accessibility: Added 113 TalkBack contentDescription labels across interactive/stateful/standalone icons, centralized 154 hardcoded Color(0x...) literals into semantic tokens in Color.kt, removed personal handle placeholders, and cleared all AutoMirrored icon & Canvas deprecation warnings.\n• 05 Unit Test Suite: Added JUnit 4 + PasswordSecurityCheckerTest (all unit tests passing).\n• 06 Seamless In-Place Upgrade: Signed with the same ATalk production certificate (CN=ATalk, SHA-256: cbd41d49...86592) as v3.18.1.",
+  "versionCode": 88,
+  "versionName": "3.18.3",
+  "tagName": "v3.18.3",
+  "releaseTitle": "ATalk v3.18.3 — Password Reset Fix, Flexible Passwords & Instant OTA Popup",
+  "releaseNotes": "• 01 Password Reset Fix: Forgot-password reset now updates the real Supabase GoTrue account password (PUT /auth/v1/user) using the caller's verified Email OTP JWT, syncs legacy profiles.password_hash with that JWT, restores the profile locally on reset, and fixes getCurrentUserId() to use the authenticated header.\n• 02 Flexible Password Rules: Keeps a 6-character minimum (matching Supabase Auth), removes character-type and common-password blocking, and changes the HaveIBeenPwned breach check to a non-blocking soft warning.\n• 03 Instant OTA Update Popup on Notes UI: Removed the 2-second launch delay and vault-unlock gate so available updates pop up automatically as soon as you open the app.\n• 04 Seamless In-Place Upgrade: Signed with the same ATalk production certificate (CN=ATalk, SHA-256: cbd41d49...86592) as v3.18.1 and v3.18.2.",
   "apkDownloadUrl": "https://raw.githubusercontent.com/TusharTyagi-63/ATalk-App/main/ATalk-latest.apk",
   "apkFileName": "ATalk-latest.apk",
-  "apkSizeBytes": 37384810,
-  "sha256": "edaf3d72d84db07352ba2e514c5408edb22b7fc3f46469bfe50044d820aef6a6",
-  "publishedAt": "2026-12-27T06:16:20Z"
+  "apkSizeBytes": 37385302,
+  "sha256": "68cb364384391b45058c705b6f714e25eadb5fee28f769f6d044bdf90d3bb3d2",
+  "publishedAt": "2026-12-27T11:10:43Z"
 }

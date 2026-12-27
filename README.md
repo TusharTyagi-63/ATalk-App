@@ -1,7 +1,7 @@
 # ATalk — Secure Mobile Communication Architecture
 > **The Ultimate Hybrid of Telegram and WhatsApp** with zero-compromise cryptographic privacy, hardened anti-forensics, strict zero-storage media policy, and ultra-fast performance on poor networks (2G/3G/lossy).
 
-[![Release](https://img.shields.io/badge/Release-v3.18.2-cyan?style=for-the-badge&logo=android)](https://github.com/TusharTyagi-63/ATalk-App/releases)
+[![Release](https://img.shields.io/badge/Release-v3.18.3-cyan?style=for-the-badge&logo=android)](https://github.com/TusharTyagi-63/ATalk-App/releases)
 [![APK Size](https://img.shields.io/badge/APK%20Size-35.7%20MB-blue?style=for-the-badge)](ATalk-latest.apk)
 [![Security](https://img.shields.io/badge/Security-Hardware%20Keystore%20GCM-green?style=for-the-badge)](https://github.com/TusharTyagi-63/ATalk)
 [![Zero Storage](https://img.shields.io/badge/Media%20Storage-Zero--Disk%20RAM--Only-red?style=for-the-badge)](https://github.com/TusharTyagi-63/ATalk)
@@ -12,7 +12,8 @@
 
 | File | Version | Size | Checksum (SHA-256) | Notes |
 |---|---|---|---|---|
-| **[ATalk-latest.apk](ATalk-latest.apk)** | `v3.18.2 (Latest)` | 35.7 MB | `edaf3d72d84db07352ba2e514c5408edb22b7fc3f46469bfe50044d820aef6a6` | Milestone 3.18.2 (Latest): Security Hardening, Deep UI & Accessibility — OTA signer certificate pinning, Vault PBKDF2 raised to 100,000 iterations, reference-counted `FLAG_SECURE` on sensitive Vault/PIN/Safe screens & dialogs, 113 TalkBack `contentDescription` labels, 154 hardcoded UI color literals centralized into `Color.kt`, all AutoMirrored icon deprecation warnings cleared, JUnit 4 unit test suite (`PasswordSecurityCheckerTest`), signed with the ATalk production keystore (`CN=ATalk`). |
+| **[ATalk-latest.apk](ATalk-latest.apk)** | `v3.18.3 (Latest)` | 35.7 MB | `68cb364384391b45058c705b6f714e25eadb5fee28f769f6d044bdf90d3bb3d2` | Milestone 3.18.3 (Latest): Password Reset Fix, Flexible Passwords & Instant OTA Popup — fixes forgot-password reset using verified GoTrue JWT (`PUT /auth/v1/user`), keeps 6-char minimum with no character-type/common-password blocks and soft HIBP breach warning, shows OTA update popup immediately over Notes UI on launch, production-signed (`CN=ATalk`, Code 88). |
+| **[ATalk-v3.18.3.apk](ATalk-v3.18.3.apk)** | `v3.18.3` | 35.7 MB | `68cb364384391b45058c705b6f714e25eadb5fee28f769f6d044bdf90d3bb3d2` | Milestone 3.18.3: Password Reset Fix, Flexible Passwords & Instant OTA Popup (Production-Signed, Code 88). |
 | **[ATalk-v3.18.2.apk](ATalk-v3.18.2.apk)** | `v3.18.2` | 35.7 MB | `edaf3d72d84db07352ba2e514c5408edb22b7fc3f46469bfe50044d820aef6a6` | Milestone 3.18.2: Security Hardening, Deep UI & Accessibility (Production-Signed, Code 87). |
 | **[ATalk-v3.18.1.apk](ATalk-v3.18.1.apk)** | `v3.18.1` | 35.7 MB | `d044b4e4416c2748c322e709c868814d79730b75f96f9d3c545bbba418a58e9c` | Milestone 3.18.1: First Production-Signed Release (Private Keystore, Code 86). |
 | **[ATalk-v3.18.0.apk](ATalk-v3.18.0.apk)** | `v3.18.0` | 35.7 MB | `0577fa40b2055d0277b83c16a643e96417b8609204c3d655af41626f654ec44` | Milestone 3.18.0: Backblaze B2 Proxy (`b2-media-proxy`), Phase A RLS Lockdown, 6-Digit Email OTP & Client-Side Breach Check (Code 85). |

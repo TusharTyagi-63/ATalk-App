@@ -1,8 +1,8 @@
 # ATalk — Secure Mobile Communication Architecture
 > **The Ultimate Hybrid of Telegram and WhatsApp** with zero-compromise cryptographic privacy, hardened anti-forensics, strict zero-storage media policy, and ultra-fast performance on poor networks (2G/3G/lossy).
 
-[![Release](https://img.shields.io/badge/Release-v3.18.3-cyan?style=for-the-badge&logo=android)](https://github.com/TusharTyagi-63/ATalk-App/releases)
-[![APK Size](https://img.shields.io/badge/APK%20Size-35.7%20MB-blue?style=for-the-badge)](ATalk-latest.apk)
+[![Release](https://img.shields.io/badge/Release-v3.19.0-cyan?style=for-the-badge&logo=android)](https://github.com/TusharTyagi-63/ATalk-App/releases)
+[![APK Size](https://img.shields.io/badge/APK%20Size-37.3%20MB-blue?style=for-the-badge)](ATalk-latest.apk)
 [![Security](https://img.shields.io/badge/Security-Hardware%20Keystore%20GCM-green?style=for-the-badge)](https://github.com/TusharTyagi-63/ATalk)
 [![Zero Storage](https://img.shields.io/badge/Media%20Storage-Zero--Disk%20RAM--Only-red?style=for-the-badge)](https://github.com/TusharTyagi-63/ATalk)
 
@@ -12,7 +12,8 @@
 
 | File | Version | Size | Checksum (SHA-256) | Notes |
 |---|---|---|---|---|
-| **[ATalk-latest.apk](ATalk-latest.apk)** | `v3.18.3 (Latest)` | 35.7 MB | `68cb364384391b45058c705b6f714e25eadb5fee28f769f6d044bdf90d3bb3d2` | Milestone 3.18.3 (Latest): Password Reset Fix, Flexible Passwords & Instant OTA Popup — fixes forgot-password reset using verified GoTrue JWT (`PUT /auth/v1/user`), keeps 6-char minimum with no character-type/common-password blocks and soft HIBP breach warning, shows OTA update popup immediately over Notes UI on launch, production-signed (`CN=ATalk`, Code 88). |
+| **[ATalk-latest.apk](ATalk-latest.apk)** | `v3.19.0 (Latest)` | 37.3 MB | `e15f84987983251b59c74a2199fe0a78c37f9524c223e417bc99580d518c8e51` | Milestone 3.19.0 (Latest): Full Remediation, E2EE, Cloud Backups, Media3 & Call Coordinator — narrowed FileProvider, WSS header auth, SIM SMS OTP removed (Email OTP + Password only), giphy-proxy + LruCache, ProGuard/lint hardening, CallSignalingCoordinator + TelecomManager, fail-closed MasterKeyManager/EphemeralCipher, PII-scrubbed Sentry CrashReporter, Tink X25519 E2EE, automated B2 `.atbk` backups (`CloudBackupWorker`), Media3 ExoPlayer stories & 720p transcoder, 6 unit test suites (Code 89, `CN=ATalk`). |
+| **[ATalk-v3.19.0.apk](ATalk-v3.19.0.apk)** | `v3.19.0` | 37.3 MB | `e15f84987983251b59c74a2199fe0a78c37f9524c223e417bc99580d518c8e51` | Milestone 3.19.0: Full Remediation, E2EE, Cloud Backups, Media3 & Call Coordinator (Production-Signed, Code 89). |
 | **[ATalk-v3.18.3.apk](ATalk-v3.18.3.apk)** | `v3.18.3` | 35.7 MB | `68cb364384391b45058c705b6f714e25eadb5fee28f769f6d044bdf90d3bb3d2` | Milestone 3.18.3: Password Reset Fix, Flexible Passwords & Instant OTA Popup (Production-Signed, Code 88). |
 | **[ATalk-v3.18.2.apk](ATalk-v3.18.2.apk)** | `v3.18.2` | 35.7 MB | `edaf3d72d84db07352ba2e514c5408edb22b7fc3f46469bfe50044d820aef6a6` | Milestone 3.18.2: Security Hardening, Deep UI & Accessibility (Production-Signed, Code 87). |
 | **[ATalk-v3.18.1.apk](ATalk-v3.18.1.apk)** | `v3.18.1` | 35.7 MB | `d044b4e4416c2748c322e709c868814d79730b75f96f9d3c545bbba418a58e9c` | Milestone 3.18.1: First Production-Signed Release (Private Keystore, Code 86). |

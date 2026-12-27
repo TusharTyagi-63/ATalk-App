@@ -1,12 +1,12 @@
 {
-  "versionCode": 89,
-  "versionName": "3.19.0",
-  "tagName": "v3.19.0",
-  "releaseTitle": "ATalk v3.19.0 — Full Remediation, E2EE, Cloud Backups, Media3 & Call Coordinator",
-  "releaseNotes": "• 01 Hardening & Quick Wins: Narrowed FileProvider paths, removed WSS query-string token leak, removed broken SIM SMS OTP (Email OTP + Password only), moved Giphy behind giphy-proxy with LruCache(64), enabled release Lint & ProGuard hardening, cleaned repo clutter, fixed hardcoded backup/session version strings, and removed personal handle placeholders.\n• 02 Call Signaling & Telecom: Single-source CallSignalingCoordinator eliminating duplicate call_signals polling, ATalkConnectionService (TelecomManager), and drop-in FCM/Agora-token/App-Links scaffolding with graceful fallbacks.\n• 03 Fail-Closed Security & Crash Reporting: Removed silent RAM-key fallback in MasterKeyManager & EphemeralCipher; added PII-scrubbed Sentry/GlitchTip CrashReporter (safe no-op when SENTRY_DSN is blank).\n• 04 Lightweight E2EE & B2 Cloud Backups: Added Tink X25519 + HKDF-SHA256 + AES-256-GCM E2eeCryptoManager (backward-compatible with legacy plaintext messages) and automated WorkManager encrypted .atbk backups to Backblaze B2 via b2-media-proxy with one-tap cloud restore.\n• 05 Media3 & Tests: Upgraded StatusStoryViewerDialog to ExoPlayer, added 720p H.264/AAC VideoTranscoder, expanded unit tests to 6 suites (all passing), and kept single arm64-v8a APK signed with CN=ATalk (seamless in-place upgrade over v3.18.1–v3.18.3).",
+  "versionCode": 90,
+  "versionName": "3.19.1",
+  "tagName": "v3.19.1",
+  "releaseTitle": "ATalk v3.19.1 — Zero Lint Errors, API 26–34 Undo Fix & UI Token Polish",
+  "releaseNotes": "• 01 Zero Release Lint Errors: Fixed PhotoRedactionDialog undo crash on Android 8–14 (API 26–34) by replacing List.removeLast() with removeAt(lastIndex); standalone lintRelease passes with 0 errors.\n• 02 UI Color Token Polish: Centralized 87 more hardcoded Color(0x...) literals across 20 files into Color.kt (dropped non-preset literals from 272 -> 29).\n• 03 Structural Extraction: Extracted Supabase DTOs into SupabaseModels.kt and NotificationToggleRow into NotificationSettingsComponents.kt.\n• 04 Seamless In-Place Upgrade: Signed with the same ATalk production certificate (CN=ATalk, SHA-256: cbd41d49...86592) as v3.18.1–v3.19.0.",
   "apkDownloadUrl": "https://raw.githubusercontent.com/TusharTyagi-63/ATalk-App/main/ATalk-latest.apk",
   "apkFileName": "ATalk-latest.apk",
-  "apkSizeBytes": 39070285,
-  "sha256": "e15f84987983251b59c74a2199fe0a78c37f9524c223e417bc99580d518c8e51",
-  "publishedAt": "2026-12-27T13:19:19Z"
+  "apkSizeBytes": 39069577,
+  "sha256": "49ef00f78c47cb37da602deb715516bf1832819ddda45bca1cbc377a423dc9d7",
+  "publishedAt": "2026-12-27T14:37:14Z"
 }

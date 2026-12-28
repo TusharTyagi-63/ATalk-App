@@ -1,7 +1,7 @@
 # ATalk — Secure Mobile Communication Architecture
 > **The Ultimate Hybrid of Telegram and WhatsApp** with zero-compromise cryptographic privacy, hardened anti-forensics, strict zero-storage media policy, and ultra-fast performance on poor networks (2G/3G/lossy).
 
-[![Release](https://img.shields.io/badge/Release-v3.20.0-cyan?style=for-the-badge&logo=android)](https://github.com/TusharTyagi-63/ATalk-App/releases)
+[![Release](https://img.shields.io/badge/Release-v3.21.0-cyan?style=for-the-badge&logo=android)](https://github.com/TusharTyagi-63/ATalk-App/releases)
 [![APK Size](https://img.shields.io/badge/APK%20Size-37.3%20MB-blue?style=for-the-badge)](ATalk-latest.apk)
 [![Security](https://img.shields.io/badge/Security-Hardware%20Keystore%20GCM-green?style=for-the-badge)](https://github.com/TusharTyagi-63/ATalk)
 [![Zero Storage](https://img.shields.io/badge/Media%20Storage-Zero--Disk%20RAM--Only-red?style=for-the-badge)](https://github.com/TusharTyagi-63/ATalk)
@@ -12,7 +12,8 @@
 
 | File | Version | Size | Checksum (SHA-256) | Notes |
 |---|---|---|---|---|
-| **[ATalk-latest.apk](ATalk-latest.apk)** | `v3.20.0 (Latest)` | 37.3 MB | `700e31827edfce0a3ede0ccaed75f4091b41503f7b5558b7fed046ff791f68c8` | Milestone 3.20.0 (Latest): Authenticated B2 photo/doc loading with live progress rings, instant incoming call pop-ups, remote-only screenshot alerts (no double warning), synced `FLAG_SECURE` & disappearing messages, WhatsApp-style global + per-chat Last Seen & Realtime presence, and overhauled Cloud Backup UI with live notification progress (Production-Signed, `CN=ATalk`, Code 91). |
+| **[ATalk-latest.apk](ATalk-latest.apk)** | `v3.21.0 (Latest)` | 37.3 MB | `7fd3aecea3570dcc675fc3b6012245e21c16002065f40c03235d787a8feb82dd` | Milestone 3.21.0 (Latest): All document formats via `b2-media-proxy` v6, audio/video speaker mode fix, Delete for Everyone on both sides in DMs, instant chat list previews via Realtime, profile picture upload & instant profile edit sync, and UI duplicacy cleanup (Production-Signed, `CN=ATalk`, Code 92). |
+| **[ATalk-v3.21.0.apk](ATalk-v3.21.0.apk)** | `v3.21.0` | 37.3 MB | `7fd3aecea3570dcc675fc3b6012245e21c16002065f40c03235d787a8feb82dd` | Milestone 3.21.0: All Document Formats, Call Speaker Fix, Profile Photos & Instant Sync (Production-Signed, Code 92). |
 | **[ATalk-v3.20.0.apk](ATalk-v3.20.0.apk)** | `v3.20.0` | 37.3 MB | `700e31827edfce0a3ede0ccaed75f4091b41503f7b5558b7fed046ff791f68c8` | Milestone 3.20.0: Media Loading, Progress Rings, Call Popups, Synced Privacy & Backup UI (Production-Signed, Code 91). |
 | **[ATalk-v3.19.1.apk](ATalk-v3.19.1.apk)** | `v3.19.1` | 37.3 MB | `49ef00f78c47cb37da602deb715516bf1832819ddda45bca1cbc377a423dc9d7` | Milestone 3.19.1: Zero Release Lint Errors, API 26–34 Undo Fix & UI Token Polish (Production-Signed, Code 90). |
 | **[ATalk-v3.19.0.apk](ATalk-v3.19.0.apk)** | `v3.19.0` | 37.3 MB | `e15f84987983251b59c74a2199fe0a78c37f9524c223e417bc99580d518c8e51` | Milestone 3.19.0: Full Remediation, E2EE, Cloud Backups, Media3 & Call Coordinator (Production-Signed, Code 89). |

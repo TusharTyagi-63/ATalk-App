@@ -1,12 +1,12 @@
 {
-  "versionCode": 90,
-  "versionName": "3.19.1",
-  "tagName": "v3.19.1",
-  "releaseTitle": "ATalk v3.19.1 — Zero Lint Errors, API 26–34 Undo Fix & UI Token Polish",
-  "releaseNotes": "• 01 Zero Release Lint Errors: Fixed PhotoRedactionDialog undo crash on Android 8–14 (API 26–34) by replacing List.removeLast() with removeAt(lastIndex); standalone lintRelease passes with 0 errors.\n• 02 UI Color Token Polish: Centralized 87 more hardcoded Color(0x...) literals across 20 files into Color.kt (dropped non-preset literals from 272 -> 29).\n• 03 Structural Extraction: Extracted Supabase DTOs into SupabaseModels.kt and NotificationToggleRow into NotificationSettingsComponents.kt.\n• 04 Seamless In-Place Upgrade: Signed with the same ATalk production certificate (CN=ATalk, SHA-256: cbd41d49...86592) as v3.18.1–v3.19.0.",
+  "versionCode": 91,
+  "versionName": "3.20.0",
+  "tagName": "v3.20.0",
+  "releaseTitle": "ATalk v3.20.0 — Media Loading, Progress Rings, Call Popups, Synced Privacy & Backup UI",
+  "releaseNotes": "• 01 Media & Document Loading Fix: Added global authenticated Coil ImageLoader with automatic 401 JWT refresh plus 401 retry in ChatDownloadManager and CloudBackupWorker so Backblaze B2 photos, documents, and backups load reliably on both sides.\n• 02 Live Progress Rings: Remote photos and documents now stream through ChatDownloadManager with determinate circular progress rings, byte counts, ETA, and tap-to-retry.\n• 03 Reliable Incoming Calls: Reconnects Realtime WebSocket with the real user JWT after vault unlock, broadcasts incoming_call/call_ended immediately, and adds a lightweight foreground safety check while disconnected.\n• 04 Remote-Only Screenshot Alerts & Synced Blocking: Fixed double screenshot callback on Android 14+ (API 34+) with 3.5s debounce, sends the warning strictly to the other person (never the capturer), and syncs FLAG_SECURE blocking across both devices.\n• 05 Synced Disappearing Messages: Disappearing timer changes now persist to Supabase and broadcast instantly via Realtime so both participants see the active timer and banner.\n• 06 Per-Chat Privacy & WhatsApp-Style Last Seen: Moved Disappearing Messages and Screenshot Restriction strictly to per-chat Contact Info, added global Last Seen visibility (Everyone/Nobody) plus per-chat Hide My Last Seen Here, and added instant Realtime typing/online/offline presence.\n• 07 Cloud Backup UI & Progress Notification: Reorganized ChatBackupScreen with plain-language cards (Cloud Backup, Local File Backup, collapsible Export Options) and added a live Android notification progress bar plus persisted last-backup metadata.\n• 08 Seamless In-Place Upgrade: Signed with the same ATalk production certificate (CN=ATalk, SHA-256: cbd41d49...86592) as v3.18.1–v3.19.1.",
   "apkDownloadUrl": "https://raw.githubusercontent.com/TusharTyagi-63/ATalk-App/main/ATalk-latest.apk",
   "apkFileName": "ATalk-latest.apk",
-  "apkSizeBytes": 39069577,
-  "sha256": "49ef00f78c47cb37da602deb715516bf1832819ddda45bca1cbc377a423dc9d7",
-  "publishedAt": "2026-12-27T14:37:14Z"
+  "apkSizeBytes": 39089801,
+  "sha256": "700e31827edfce0a3ede0ccaed75f4091b41503f7b5558b7fed046ff791f68c8",
+  "publishedAt": "2026-12-28T14:30:35Z"
 }

@@ -1,12 +1,12 @@
 {
-  "versionCode": 96,
-  "versionName": "3.25.0",
-  "tagName": "v3.25.0",
-  "releaseTitle": "ATalk v3.25.0 — Password Reset Fix, No Breach Popup, Status Composer Fix & Chat Header Avatar",
-  "releaseNotes": "• 01 Password Reset Error Fix: Updated SupabaseMessageRepository.setUserPasswordWithReason() to refresh expired JWTs on HTTP 401 and display the exact server error (e.g. same_password, weak_password, or session expired) instead of a misleading connection error.\n• 02 Removed Breach Warning Popup: Removed the HaveIBeenPwned breach warning toast from signup and password reset so users can freely choose any password >= 6 characters without extra warning popups.\n• 03 Status Photo Composer Bounds Fix: Rebuilt StatusMediaComposerDialog with a constrained Column + safeDrawingPadding() + weighted preview area so the header, photo/video preview, caption bar, and send button never overflow off-screen.\n• 04 Chat Room Top Bar Profile Picture: Updated SpatialIslandHeader and ChatRoomScreen to display the contact's real profile picture inside the circular avatar left of the username (with initial fallback).\n• 05 Seamless In-Place Upgrade: Signed with the same ATalk production certificate (CN=ATalk, SHA-256: cbd41d49...86592) as v3.18.1–v3.24.0, with Dynamic Agora Call Tokens and Sentry DSN preserved.",
+  "versionCode": 97,
+  "versionName": "3.26.0",
+  "tagName": "v3.26.0",
+  "releaseTitle": "ATalk v3.26.0 — Complete Session & Logout Security Fixes, Verified Email Tick & Profile Password Update",
+  "releaseNotes": "• 01 Fixed Forgot-Password Premature Login Bug: Verifying email OTP in password reset no longer marks the account logged in until Step 4 (Save Password & Log In) actually succeeds.\n• 02 Fixed Remote Kill Switch Self-Resurrection: AppNavigation now checks checkIsCurrentDeviceRevoked() BEFORE registerOrUpdateSession(), so remotely terminated devices cannot un-revoke themselves on unlock.\n• 03 Unified Full Server Logout: Added SupabaseMessageRepository.performFullLogout() used by Settings, Linked Devices, and remote kill-switch. Revokes user_sessions row, deletes device FCM push_tokens row, calls GoTrue /auth/v1/logout, disconnects Realtime, clears local message caches, wipes bio/avatarColor/revoked prefs, and locks the vault.\n• 04 Hardened Vault Unlock Gate: Unlocks to Chats only when isUserRegistered(), non-blank auth token, AND !isDeviceRevoked() are all true.\n• 05 Verified Email Tick & Update Email in Profile: Profile Contact Info now shows a green verified checkmark next to the linked email address with an Update button opening LinkEmailSheet.\n• 06 Update Password Option in Profile: Added Update Password row and dialog in ProfileScreen backed by GoTrue setUserPasswordWithReason() (>= 6 chars, no breach warning popup, exact server errors).\n• 07 Honest Linked Devices Screen: Replaced misleading desktop QR card with Active Session Protection overview.\n• 08 Seamless In-Place Upgrade: Signed with the same ATalk production certificate (CN=ATalk, SHA-256: cbd41d49...86592) as v3.18.1–v3.25.0.",
   "apkDownloadUrl": "https://raw.githubusercontent.com/TusharTyagi-63/ATalk-App/main/ATalk-latest.apk",
   "apkFileName": "ATalk-latest.apk",
-  "apkSizeBytes": 39125329,
-  "sha256": "26825eb1771649b561ea168decb04f116b9f6d28159a3bc7cda752786ba52659",
-  "publishedAt": "2026-12-29T12:55:37Z"
+  "apkSizeBytes": 39129269,
+  "sha256": "8e9b0b005d21a94af1ff92c3d4e0681e88b6b1926c3cc66bb279c1611a8e71b0",
+  "publishedAt": "2026-12-29T13:37:35Z"
 }

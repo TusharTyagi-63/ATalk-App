@@ -1,7 +1,7 @@
 # ATalk — Secure Mobile Communication Architecture
 > **The Ultimate Hybrid of Telegram and WhatsApp** with zero-compromise cryptographic privacy, hardened anti-forensics, strict zero-storage media policy, and ultra-fast performance on poor networks (2G/3G/lossy).
 
-[![Release](https://img.shields.io/badge/Release-v3.25.0-cyan?style=for-the-badge&logo=android)](https://github.com/TusharTyagi-63/ATalk-App/releases)
+[![Release](https://img.shields.io/badge/Release-v3.26.0-cyan?style=for-the-badge&logo=android)](https://github.com/TusharTyagi-63/ATalk-App/releases)
 [![APK Size](https://img.shields.io/badge/APK%20Size-37.3%20MB-blue?style=for-the-badge)](ATalk-latest.apk)
 [![Security](https://img.shields.io/badge/Security-Hardware%20Keystore%20GCM-green?style=for-the-badge)](https://github.com/TusharTyagi-63/ATalk)
 [![Zero Storage](https://img.shields.io/badge/Media%20Storage-Zero--Disk%20RAM--Only-red?style=for-the-badge)](https://github.com/TusharTyagi-63/ATalk)
@@ -12,7 +12,8 @@
 
 | File | Version | Size | Checksum (SHA-256) | Notes |
 |---|---|---|---|---|
-| **[ATalk-latest.apk](ATalk-latest.apk)** | `v3.25.0 (Latest)` | 37.3 MB | `26825eb1771649b561ea168decb04f116b9f6d28159a3bc7cda752786ba52659` | Milestone 3.25.0 (Latest): Real GoTrue password reset errors + 401 refresh, removed breach warning popup, bounded Status photo composer (never overflows off-screen), and contact profile picture inside the chat room top bar (Production-Signed, `CN=ATalk`, Code 96). |
+| **[ATalk-latest.apk](ATalk-latest.apk)** | `v3.26.0 (Latest)` | 37.3 MB | `8e9b0b005d21a94af1ff92c3d4e0681e88b6b1926c3cc66bb279c1611a8e71b0` | Milestone 3.26.0 (Latest): Complete login/logout session security fixes (forgot-password premature login fix, remote kill-switch order fix, full server logout revoking `user_sessions` + `push_tokens` + GoTrue + Realtime + caches, hardened unlock gate), verified email checkmark + Update Email, and Update Password dialog in Profile (Production-Signed, `CN=ATalk`, Code 97). |
+| **[ATalk-v3.26.0.apk](ATalk-v3.26.0.apk)** | `v3.26.0` | 37.3 MB | `8e9b0b005d21a94af1ff92c3d4e0681e88b6b1926c3cc66bb279c1611a8e71b0` | Milestone 3.26.0: Session & Logout Fixes, Verified Email Tick & Profile Password Update (Production-Signed, Code 97). |
 | **[ATalk-v3.25.0.apk](ATalk-v3.25.0.apk)** | `v3.25.0` | 37.3 MB | `26825eb1771649b561ea168decb04f116b9f6d28159a3bc7cda752786ba52659` | Milestone 3.25.0: Password Reset Fix, No Breach Popup, Status Composer Fix & Chat Header Avatar (Production-Signed, Code 96). |
 | **[ATalk-v3.24.0.apk](ATalk-v3.24.0.apk)** | `v3.24.0` | 37.3 MB | `c7870245821fb06255a1a2be5aa32b634bc07e822c9479e4e10a129309507e07` | Milestone 3.24.0: Screen Share Fix, Stealth Call Flow, Status Overhaul, Dynamic Agora Tokens & HD Avatars (Production-Signed, Code 95). |
 | **[ATalk-v3.23.0.apk](ATalk-v3.23.0.apk)** | `v3.23.0` | 37.3 MB | `823c6eaafe3e5f764cce44bc0682d8869c98450d0ff423f19e36549d836c7bab` | Milestone 3.23.0: Avatar Upload Fix, Screen Share, Minimized Calls, Cloud-Only Backups & Custom View-Once (Production-Signed, Code 94). |

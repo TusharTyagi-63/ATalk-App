@@ -1,12 +1,12 @@
 {
-  "versionCode": 97,
-  "versionName": "3.26.0",
-  "tagName": "v3.26.0",
-  "releaseTitle": "ATalk v3.26.0 — Complete Session & Logout Security Fixes, Verified Email Tick & Profile Password Update",
-  "releaseNotes": "• 01 Fixed Forgot-Password Premature Login Bug: Verifying email OTP in password reset no longer marks the account logged in until Step 4 (Save Password & Log In) actually succeeds.\n• 02 Fixed Remote Kill Switch Self-Resurrection: AppNavigation now checks checkIsCurrentDeviceRevoked() BEFORE registerOrUpdateSession(), so remotely terminated devices cannot un-revoke themselves on unlock.\n• 03 Unified Full Server Logout: Added SupabaseMessageRepository.performFullLogout() used by Settings, Linked Devices, and remote kill-switch. Revokes user_sessions row, deletes device FCM push_tokens row, calls GoTrue /auth/v1/logout, disconnects Realtime, clears local message caches, wipes bio/avatarColor/revoked prefs, and locks the vault.\n• 04 Hardened Vault Unlock Gate: Unlocks to Chats only when isUserRegistered(), non-blank auth token, AND !isDeviceRevoked() are all true.\n• 05 Verified Email Tick & Update Email in Profile: Profile Contact Info now shows a green verified checkmark next to the linked email address with an Update button opening LinkEmailSheet.\n• 06 Update Password Option in Profile: Added Update Password row and dialog in ProfileScreen backed by GoTrue setUserPasswordWithReason() (>= 6 chars, no breach warning popup, exact server errors).\n• 07 Honest Linked Devices Screen: Replaced misleading desktop QR card with Active Session Protection overview.\n• 08 Seamless In-Place Upgrade: Signed with the same ATalk production certificate (CN=ATalk, SHA-256: cbd41d49...86592) as v3.18.1–v3.25.0.",
+  "versionCode": 98,
+  "versionName": "3.26.1",
+  "tagName": "v3.26.1",
+  "releaseTitle": "ATalk v3.26.1",
+  "releaseNotes": "chore: bump version to 3.26.1 (98) to verify cloud release pipeline",
   "apkDownloadUrl": "https://raw.githubusercontent.com/TusharTyagi-63/ATalk-App/main/ATalk-latest.apk",
   "apkFileName": "ATalk-latest.apk",
-  "apkSizeBytes": 39129269,
-  "sha256": "8e9b0b005d21a94af1ff92c3d4e0681e88b6b1926c3cc66bb279c1611a8e71b0",
-  "publishedAt": "2026-12-29T13:37:35Z"
+  "apkSizeBytes": 39129137,
+  "sha256": "b668e7b3d5f00645dc45d53a2ad63dfb32014d0836e4129d39212ea1b6b4b10a",
+  "publishedAt": "2026-12-29T15:10:20Z"
 }

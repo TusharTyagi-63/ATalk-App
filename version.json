@@ -1,12 +1,12 @@
 {
-  "versionCode": 98,
-  "versionName": "3.26.1",
-  "tagName": "v3.26.1",
-  "releaseTitle": "ATalk v3.26.1",
-  "releaseNotes": "chore: bump version to 3.26.1 (98) to verify cloud release pipeline",
+  "versionCode": 99,
+  "versionName": "3.27.0",
+  "tagName": "v3.27.0",
+  "releaseTitle": "ATalk v3.27.0",
+  "releaseNotes": "fix: add missing AndroidView import in ActiveCallScreen for Agora PiP",
   "apkDownloadUrl": "https://raw.githubusercontent.com/TusharTyagi-63/ATalk-App/main/ATalk-latest.apk",
   "apkFileName": "ATalk-latest.apk",
-  "apkSizeBytes": 39129137,
-  "sha256": "b668e7b3d5f00645dc45d53a2ad63dfb32014d0836e4129d39212ea1b6b4b10a",
-  "publishedAt": "2026-12-29T15:10:20Z"
+  "apkSizeBytes": 39158049,
+  "sha256": "eb0deecf0e83154b0370cbe4fa53fe410b135111e84d4da482066e3f66ad6fac",
+  "publishedAt": "2026-12-29T16:34:44Z"
 }

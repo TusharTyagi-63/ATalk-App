@@ -1,7 +1,7 @@
 # ATalk — Secure Mobile Communication Architecture
 > **The Ultimate Hybrid of Telegram and WhatsApp** with zero-compromise cryptographic privacy, hardened anti-forensics, strict zero-storage media policy, and ultra-fast performance on poor networks (2G/3G/lossy).
 
-[![Release](https://img.shields.io/badge/Release-v3.23.0-cyan?style=for-the-badge&logo=android)](https://github.com/TusharTyagi-63/ATalk-App/releases)
+[![Release](https://img.shields.io/badge/Release-v3.24.0-cyan?style=for-the-badge&logo=android)](https://github.com/TusharTyagi-63/ATalk-App/releases)
 [![APK Size](https://img.shields.io/badge/APK%20Size-37.3%20MB-blue?style=for-the-badge)](ATalk-latest.apk)
 [![Security](https://img.shields.io/badge/Security-Hardware%20Keystore%20GCM-green?style=for-the-badge)](https://github.com/TusharTyagi-63/ATalk)
 [![Zero Storage](https://img.shields.io/badge/Media%20Storage-Zero--Disk%20RAM--Only-red?style=for-the-badge)](https://github.com/TusharTyagi-63/ATalk)
@@ -12,7 +12,8 @@
 
 | File | Version | Size | Checksum (SHA-256) | Notes |
 |---|---|---|---|---|
-| **[ATalk-latest.apk](ATalk-latest.apk)** | `v3.23.0 (Latest)` | 37.3 MB | `823c6eaafe3e5f764cce44bc0682d8869c98450d0ff423f19e36549d836c7bab` | Milestone 3.23.0 (Latest): Avatar upload & API URL fixes, minimized active call HUD, Android 14+ screen sharing, phone number removal, cloud-only scheduled backups, instant double-tick receipts, in-app incoming call banner, HD upload progress rings & 0ms photo loading, long-press media fix + quick reactions, and real view-once media with custom view counts & timers (Production-Signed, `CN=ATalk`, Code 94). |
+| **[ATalk-latest.apk](ATalk-latest.apk)** | `v3.24.0 (Latest)` | 37.3 MB | `c7870245821fb06255a1a2be5aa32b634bc07e822c9479e4e10a129309507e07` | Milestone 3.24.0 (Latest): Real screen-sharing fix (Agora `full-screen-sharing:4.4.1`, resolves Sentry `ATALK-1`), dynamic 1-hour Agora tokens (`agora-token` v4), stealth incoming call flow (Notes -> password -> in-app banner), Fit/Fill & reconnect call UX, full Status overhaul (`b2-media-proxy` v9), drawer profile pic & `1440px` HD avatars, voice seek bar, Open Settings permission prompt, Coil RAM wipe on lock, dead code cleanup & modularized components (Production-Signed, `CN=ATalk`, Code 95). |
+| **[ATalk-v3.24.0.apk](ATalk-v3.24.0.apk)** | `v3.24.0` | 37.3 MB | `c7870245821fb06255a1a2be5aa32b634bc07e822c9479e4e10a129309507e07` | Milestone 3.24.0: Screen Share Fix, Stealth Call Flow, Status Overhaul, Dynamic Agora Tokens & HD Avatars (Production-Signed, Code 95). |
 | **[ATalk-v3.23.0.apk](ATalk-v3.23.0.apk)** | `v3.23.0` | 37.3 MB | `823c6eaafe3e5f764cce44bc0682d8869c98450d0ff423f19e36549d836c7bab` | Milestone 3.23.0: Avatar Upload Fix, Screen Share, Minimized Calls, Cloud-Only Backups & Custom View-Once (Production-Signed, Code 94). |
 | **[ATalk-v3.22.0.apk](ATalk-v3.22.0.apk)** | `v3.22.0` | 37.3 MB | `8bc2b5587b1541642eb6efd68b2d18803aaa65fae084024438c9e6bcbe793dd1` | Milestone 3.22.0: Telegram Emoji Controls, Automatic DM E2EE, FCM Push & Sentry (Production-Signed, Code 93). |
 | **[ATalk-v3.21.0.apk](ATalk-v3.21.0.apk)** | `v3.21.0` | 37.3 MB | `7fd3aecea3570dcc675fc3b6012245e21c16002065f40c03235d787a8feb82dd` | Milestone 3.21.0: All Document Formats, Call Speaker Fix, Profile Photos & Instant Sync (Production-Signed, Code 92). |
